@@ -1,0 +1,83 @@
+# PatternForge
+
+## About the Project
+
+PatternForge is a Spring Boot application developed to understand and demonstrate Structural Design Patterns in Java. The project provides REST APIs that showcase how different design patterns can be used in real-world applications such as dashboard management, widget rendering, styling, and system integration.
+
+The main goal of this project is to learn the practical implementation of design patterns rather than just studying the theory.
+
+## Design Patterns Implemented
+
+### Composite Pattern
+
+Used to create a dashboard structure where containers can contain widgets and even other containers. This helps represent hierarchical structures.
+
+### Decorator Pattern
+
+Used to dynamically add features such as Shadow, Border, and Logging to widgets without modifying the original widget class.
+
+### Adapter Pattern
+
+Used to integrate a legacy chart library with the current application using a common interface.
+
+### Facade Pattern
+
+Provides a simple API to interact with multiple dashboard-related subsystems through a single entry point.
+
+### Proxy Pattern
+
+Acts as an intermediary before rendering dashboards and can be used for logging and access control.
+
+### Bridge Pattern
+
+Separates widget types from rendering implementations, allowing both to evolve independently.
+
+### Flyweight Pattern
+
+Optimizes memory usage by sharing common style objects instead of creating duplicate objects.
+
+### Aspect-Oriented Programming (AOP)
+
+Used to log controller method execution without modifying the actual business logic.
+
+### WebSocket
+
+Implemented for real-time event tracing and communication between components.
+
+## Technologies Used
+
+* Java
+* Spring Boot
+* Spring Web
+* Spring AOP
+* Spring WebSocket
+* Maven
+* Swagger/OpenAPI
+* Git & GitHub
+
+## Features
+
+* RESTful APIs
+* Swagger API Documentation
+* Real-time event tracing
+* Design Pattern Demonstrations
+* Dashboard and Widget Management
+* Memory Optimization using Flyweight Pattern
+
+## How to Run the Project
+
+1. Clone the repository.
+2. Open the project in VS Code or IntelliJ IDEA.
+3. Run the following command:
+
+```bash
+./mvnw spring-boot:run
+```
+
+4. Open Swagger UI:
+
+http://localhost:8080/swagger-ui/index.html
+
+## Learning Outcome
+
+Through this project, I gained practical experience with Structural Design Patterns, Spring Boot development, REST API creation, AOP, WebSocket communication, and API documentation using Swagger.
